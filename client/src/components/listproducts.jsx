@@ -5,8 +5,6 @@ import ProductCard from './productcard';
 const ProductList = () => {
   const [products, setProducts] = useState([]);
   const [selectedProduct, setSelectedProduct] = useState(null);
-  
-  // 1. ستيت الفلترة (Default: ALL)
   const [activeFilter, setActiveFilter] = useState('ALL');
 
   useEffect(() => {
@@ -21,13 +19,11 @@ const ProductList = () => {
     fetchProducts();
   }, []);
 
-  // ليستة الأنواع اللي عندك
   const categories = ['ALL', 'WEDDING', 'ANNIVERSARY', 'GIFTS'];
 
   return (
     <div className="relative min-h-screen bg-gray-50/50 px-4 md:px-10">
       
-      {/* 2. الـ Buttons متاع الفلترة */}
       <div className="flex justify-center gap-4 py-8">
         {categories.map((cat) => (
           <button
@@ -44,10 +40,8 @@ const ProductList = () => {
         ))}
       </div>
 
-      {/* الـ Grid متاع الورد */}
       <div className="flex flex-wrap justify-center gap-6 py-8">
         {products
-          // 3. الغربال (Filter Logic)
           .filter(flower => activeFilter === 'ALL' || flower.category === activeFilter)
           .map((flower) => (
             <div 
@@ -65,7 +59,6 @@ const ProductList = () => {
           ))}
       </div>
 
-      {/* 4. الـ Modal (نفس الـ Design متاعك) */}
       {selectedProduct && (
         <div 
           className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm transition-all"

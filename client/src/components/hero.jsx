@@ -1,7 +1,6 @@
 const Hero = () => {
   return (
     <div className="relative w-full h-[450px] flex items-center overflow-hidden bg-gradient-to-r from-[#FFF5F7] via-[#FFF5F7] to-transparent">
-      {/* الـ Text Content */}
       <div className="relative z-10 pl-20 w-1/2">
         <h1 className="text-5xl font-bold text-gray-800 leading-tight mb-4">
           Premium Flowers <br /> 
@@ -15,7 +14,6 @@ const Hero = () => {
         </button>
       </div>
 
-      {/* الـ Image Container مع الـ Masking الفني */}
       <div className="absolute right-0 top-0 h-full w-[60%]">
         <div className="absolute inset-0 bg-gradient-to-r from-[#FFF5F7] to-transparent z-10 w-1/3"></div>
         <img 

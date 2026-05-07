@@ -13,7 +13,7 @@ const Product = sequelize.define('Product', {
     type: DataTypes.TEXT
   },
   image: {
-    type: DataTypes.STRING // هوني نحطو رابط تصويرة الوردة
+    type: DataTypes.STRING
   },
   stock: {
     type: DataTypes.INTEGER,

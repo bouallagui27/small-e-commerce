@@ -1,7 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 const sequelize = require('./config/database');
-const Product = require('./models/flower'); // جيب الـ Model لهنا طول
+const Product = require('./models/flower');
 const productRoutes = require('./routes/producstroutes');
 
 const app = express();
@@ -12,7 +12,6 @@ app.use('/products', productRoutes);
 
 const addproducts = async () => {
     try {
-        // نثبتوا قبل ما نزيدوا: إذا كان الجدول فيه داتا، ما نزيدوش
         const count = await Product.count();
         if (count > 0) {
             console.log('ℹ️ Products already exist, skipping seed.');
@@ -35,7 +34,6 @@ const addproducts = async () => {
     }
 };
 
-// Sync وحدة بركة تكفي لـ كل شيء
 sequelize.sync({ alter: false }).then(() => {
     console.log('✅ Database synced successfully!');
     addproducts(); 

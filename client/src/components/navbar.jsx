@@ -2,7 +2,6 @@ import { Search, ShoppingCart } from 'lucide-react';
 
 const Navbar = () => {
   return (
-    /* زدت هوني: sticky, top-0, z-40 والـ bg ركحتو باش يولي شفاف شوية */
     <nav className="sticky top-0 z-40 flex items-center justify-between px-12 py-4 bg-white/90 backdrop-blur-md shadow-sm border-b border-gray-100 transition-all">
       <div className="flex items-center gap-2">
         <div className="bg-pink-100 p-2 rounded-full">

@@ -10,7 +10,6 @@ const ContactUs = () => {
     e.preventDefault();
     setIsSending(true);
 
-    // هوني حطيتلك الـ IDs متاعك اللي طلعناهم مع بعضنا
     emailjs.sendForm(
       'service_imogrub',   
       'template_vq7k8ag',  
@@ -34,13 +33,12 @@ const ContactUs = () => {
         <div className="text-center mb-16">
           <h2 className="text-4xl font-serif text-gray-900 mb-4">Contact Bloom</h2>
           <p className="text-gray-500 max-w-lg mx-auto">
-            وصلنا لأي استفسار والا طلب خاص، أحنا هوني باش نعاونوك تختار أحلى ورد.
+          For any inquiries or special requests, we are here to help you choose the most beautiful roses.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-16 bg-gray-50 p-8 md:p-16 rounded-[3rem] shadow-sm">
           
-          {/* Info Section */}
           <div className="space-y-10">
             <div className="flex items-start gap-5">
               <div className="bg-pink-100 p-4 rounded-2xl text-pink-500">
@@ -73,26 +71,25 @@ const ContactUs = () => {
             </div>
           </div>
 
-          {/* Contact Form */}
           <form ref={form} onSubmit={sendEmail} className="flex flex-col gap-5">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <input 
                 type="text" 
-                name="from_name" // لازم نفس الاسم اللي في الـ Template
+                name="from_name"
                 placeholder="Your Name" 
                 required 
                 className="p-4 rounded-2xl border border-gray-200 bg-white focus:ring-2 focus:ring-pink-200 outline-none transition-all"
               />
               <input 
                 type="email" 
-                name="from_email" // لازم نفس الاسم اللي في الـ Template
+                name="from_email"
                 placeholder="Your Email" 
                 required 
                 className="p-4 rounded-2xl border border-gray-200 bg-white focus:ring-2 focus:ring-pink-200 outline-none transition-all"
               />
             </div>
             <textarea 
-              name="message" // لازم نفس الاسم اللي في الـ Template
+              name="message"
               placeholder="How can we help you?" 
               rows="5" 
               required
